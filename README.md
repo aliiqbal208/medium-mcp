@@ -37,7 +37,7 @@ Medium MCP (Model Context Protocol) server enables AI assistants to interact wit
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/aliiqbal208/medium-mcp-server.git
+git clone https://github.com/aliiqbal208/medium-mcp.git
 cd medium-mcp-server
 
 # 2. Install dependencies
@@ -276,14 +276,6 @@ console.log(`Remaining: ${rateLimitInfo.remaining}`);
 - 👥 Collaboration features
 - 🔔 Webhook support
 
-## 📄 License
-
-MIT
-
-## 🙏 Credits
-
-- Original concept by [Muhammad Ali](https://github.com/aliiqbal208)
-- Enhanced with Phase 1 improvements
 
 ## 🤝 Contributing
 
